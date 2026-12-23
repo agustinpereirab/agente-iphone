@@ -1,0 +1,13 @@
+{
+  "name": "agente-spotify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tool de Spotify para el agente de Atajos: un endpoint en Vercel que controla Spotify por la API.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node tests/run.mjs && node tests/agent.mjs && node tests/weather.mjs"
+  }
+}
